@@ -40,17 +40,17 @@ Los métodos y estados expresan intención, pero necesitas implementar sus garan
 
 ### Leer el resultado sin adivinar
 
-| Estado | Qué comunica en nuestros ejemplos |
-| --- | --- |
-| 200 | Consulta o cambio completado con respuesta |
-| 201 | Recurso creado |
-| 204 | Operación exitosa sin cuerpo de respuesta |
-| 400 | Petición o datos inválidos |
-| 401 | No hay una sesión válida |
-| 403 | No se permite esa operación |
-| 404 | No se encontró el recurso solicitado |
-| 409 | Conflicto con estado o unicidad |
-| 500 | Fallo inesperado del servidor |
+| Estado | Qué comunica en nuestros ejemplos          |
+| ------ | ------------------------------------------ |
+| 200    | Consulta o cambio completado con respuesta |
+| 201    | Recurso creado                             |
+| 204    | Operación exitosa sin cuerpo de respuesta  |
+| 400    | Petición o datos inválidos                 |
+| 401    | No hay una sesión válida                   |
+| 403    | No se permite esa operación                |
+| 404    | No se encontró el recurso solicitado       |
+| 409    | Conflicto con estado o unicidad            |
+| 500    | Fallo inesperado del servidor              |
 
 Un JSON mal formado también es 400. Un cuerpo con `{ "error": "..." }` y estado 200 confunde a los consumidores. El estado debe corresponder con lo ocurrido. Tampoco prometas que todo error es del usuario: si la base no está disponible, corregir el nombre del evento no solucionará nada.
 
