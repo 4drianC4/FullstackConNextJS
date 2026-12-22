@@ -98,8 +98,13 @@ html, body {
 
 /* ---------- Tipografía ---------- */
 .reveal .slides section {
-  padding: 0 70px;
   box-sizing: border-box;
+}
+/* Advanced Slides envuelve cada diapositiva en un div de 1280x720:
+   el margen interior va ahí para que nada pise el marco. */
+.reveal .slides section > div:not(.cartas) {
+  box-sizing: border-box !important;
+  padding: 48px 90px !important;
 }
 
 .reveal h1, .reveal h2, .reveal h3 {
@@ -187,7 +192,7 @@ html, body {
   border: 0;
   padding: 18px 22px;
   font-size: 1em; /* el <pre> ya va a 0.55em en reveal */
-  line-height: 1.4;
+  line-height: 1.32;
   max-height: 560px;
   border-radius: 6px;
   color: var(--pergamino);
@@ -204,6 +209,8 @@ html, body {
 
 /* ---------- Tablas ---------- */
 .reveal table {
+  /* margen vertical fijo: con 'auto' Advanced Slides empuja el título contra el marco */
+  margin: 0.5em auto !important;
   font-size: 0.7em;
   border-collapse: separate;
   border-spacing: 0;
@@ -220,7 +227,7 @@ html, body {
 }
 .reveal table td { border-bottom: 1px solid rgba(201, 154, 91, 0.18) !important; }
 .reveal table tr:nth-child(even) td { background: rgba(255, 255, 255, 0.03); }
-.reveal table th, .reveal table td { padding: 0.45em 0.9em; }
+.reveal table th, .reveal table td { padding: 0.45em 0.9em; white-space: normal; }
 
 /* ---------- Citas: pergamino arcano ---------- */
 .reveal blockquote {
@@ -248,7 +255,7 @@ html, body {
 .reveal blockquote::after { right: -0.6em; }
 
 /* ---------- Diagramas mermaid ---------- */
-.reveal .mermaid svg { max-width: 100%; }
+.reveal .mermaid svg { width: 880px; max-width: 100% !important; max-height: 420px; height: auto; }
 .reveal .mermaid .node rect,
 .reveal .mermaid .node polygon,
 .reveal .mermaid .node path,
@@ -264,6 +271,20 @@ html, body {
 .reveal .mermaid .edgePath path { stroke: var(--oro) !important; }
 .reveal .mermaid marker path, .reveal .mermaid .arrowheadPath { fill: var(--oro) !important; stroke: var(--oro) !important; }
 .reveal .mermaid .edgeLabel { background: var(--tinta) !important; color: var(--purpura-claro) !important; }
+
+/* Diagramas de secuencia */
+.reveal .mermaid .actor {
+  fill: var(--purpura-noche) !important;
+  stroke: var(--oro) !important;
+}
+.reveal .mermaid text.actor > tspan,
+.reveal .mermaid .messageText,
+.reveal .mermaid .noteText > tspan { fill: var(--pergamino) !important; stroke: none !important; }
+.reveal .mermaid .actor-line { stroke: rgba(201, 154, 91, 0.45) !important; }
+.reveal .mermaid .messageLine0,
+.reveal .mermaid .messageLine1 { stroke: var(--oro) !important; }
+.reveal .mermaid #arrowhead path,
+.reveal .mermaid .arrowheadPath { fill: var(--oro) !important; stroke: var(--oro) !important; }
 
 /* ---------- Portada y separadores de sección ---------- */
 .reveal section.portada h1 { font-size: 3.1em; margin-bottom: 0.15em; }
@@ -291,14 +312,17 @@ html, body {
 /* ---------- Cartas de tarot ---------- */
 .reveal .cartas {
   display: grid;
-  grid-template-columns: repeat(var(--n, 3), 1fr);
-  gap: 34px;
+  grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr));
+  gap: 30px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 8px;
   margin-top: 0.4em;
 }
 .reveal .carta {
   position: relative;
   padding: 1.1em 0.9em 1em;
-  min-height: 330px;
+  min-height: 250px;
   text-align: center;
   font-size: 0.72em;
   border: 1.5px solid var(--oro);
