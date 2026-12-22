@@ -77,15 +77,9 @@ note: 12 min.
 
 ## JWS · firmado · 3 partes
 
-```text
-eyJhbGciOiJIUzI1NiJ9 . eyJzdWIiOiIxMjMiLCJleHAiOjE3OTd9 . T2sxZm1hX3NpZ25hdHVyZQ
-      header                      payload                         firma
-```
+![[clase8-jws.svg]]
 
-- **header**: algoritmo `{"alg":"HS256"}`
-- **payload**: los datos (*claims*)
-- **firma**: nadie lo **modificó**
-- ⚠️ payload **codificado, no cifrado** → se lee en jwt.io
+La firma impide **cambiarlo**, pero no **leerlo** → se abre en jwt.io
 
 note: El JWT "clásico". Cualquiera puede leer el contenido; la firma solo impide cambiarlo.
 
@@ -93,17 +87,7 @@ note: El JWT "clásico". Cualquiera puede leer el contenido; la firma solo impid
 
 ## JWE · cifrado · 5 partes
 
-```text
-header . clave . iv . contenido-cifrado . tag
-```
-
-| Parte | Qué es |
-| --- | --- |
-| `header` | `{"alg":"dir","enc":"A256CBC-HS512"}` |
-| `clave` | vacía: se usa la clave derivada del secreto |
-| `iv` | aleatorio en cada token |
-| `contenido-cifrado` | claims con AES-256 |
-| `tag` | HMAC-SHA-512: detecta cambios |
+![[clase8-jwe.svg]]
 
 <span class="sello">Auth.js usa JWE</span>
 
@@ -269,41 +253,13 @@ note: 30 min.
 
 ## Cómo está organizado un módulo
 
-```text
-src/features/<modulo>/
-├─ shared/schemas/<entidad>.schema.ts        # CONTRATO zod
-├─ backend/
-│  ├─ dtos/<entidad>.dto.ts                  # select público
-│  ├─ controllers/<entidad>/crud/<verbo>.ts
-│  ├─ services/<entidad>/crud/<verbo>.ts
-│  └─ services/<entidad>/<accion>.ts         # no CRUD
-└─ frontend/
-src/app/          → solo enruta
-src/shared/lib/   → prisma, access, api-error, origin
-```
-
-`route.ts → controller → service → Prisma`
+![[clase8-estructura-modulo.svg]]
 
 --
 
 ## Archivos de autenticación
 
-```text
-src/
-├─ auth.ts                                   # configura Auth.js
-├─ types/next-auth.d.ts
-├─ app/api/auth/[...nextauth]/route.ts
-├─ app/api/users/route.ts                    # GET · POST
-└─ features/users/
-   ├─ shared/schemas/user.schema.ts          # loginSchema, createUserSchema
-   └─ backend/
-      ├─ dtos/user.dto.ts
-      ├─ controllers/user/crud/create.ts
-      ├─ services/user/crud/create.ts
-      └─ services/user/verify-credentials.ts
-```
-
-`auth.ts` **configura** · el contrato **valida** · el servicio **verifica**
+![[clase8-archivos-auth.svg]]
 
 ---
 

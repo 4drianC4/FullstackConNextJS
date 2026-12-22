@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1162 370" width="1162" height="370">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#1d0f33"/><stop offset="1" stop-color="#0b0712"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="1158" height="366" rx="14" fill="url(#glow)" stroke="#c99a5b" stroke-width="2"/>
+  <rect x="10" y="10" width="1142" height="350" rx="10" fill="none" stroke="#8a6233" stroke-width="1" opacity="0.7"/>
+  <rect x="40" y="58" width="290" height="64" rx="8" fill="#24123d" stroke="#b394e0" stroke-width="2"/>
+  <text x="185.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >eyJhbGciOiJIUzI1NiJ9</text>
+  <path d="M48 136 v10 h274 v-10" fill="none" stroke="#b394e0" stroke-width="1.5"/>
+  <line x1="185.0" y1="146" x2="185.0" y2="158" stroke="#b394e0" stroke-width="1.5"/>
+  <text x="185.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#b394e0" text-anchor="middle" font-weight="bold" letter-spacing="2">HEADER</text>
+  <text x="185.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >algoritmo</text>
+  <text x="185.0" y="236" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="15" fill="#ece3d3" text-anchor="middle" font-weight="normal" >{"alg":"HS256"}</text>
+  <text x="343.0" y="100.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" fill="#f1d9a7" text-anchor="middle" font-weight="bold" >.</text>
+  <rect x="356" y="58" width="440" height="64" rx="8" fill="#2e2210" stroke="#c99a5b" stroke-width="2"/>
+  <text x="576.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >eyJzdWIiOiIxMjMiLCJleHAi…</text>
+  <path d="M364 136 v10 h424 v-10" fill="none" stroke="#c99a5b" stroke-width="1.5"/>
+  <line x1="576.0" y1="146" x2="576.0" y2="158" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="576.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#c99a5b" text-anchor="middle" font-weight="bold" letter-spacing="2">PAYLOAD</text>
+  <text x="576.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >los datos (claims)</text>
+  <text x="576.0" y="236" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="15" fill="#ece3d3" text-anchor="middle" font-weight="normal" >{"sub":"123","exp":…}</text>
+  <text x="809.0" y="100.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" fill="#f1d9a7" text-anchor="middle" font-weight="bold" >.</text>
+  <rect x="822" y="58" width="300" height="64" rx="8" fill="#0f2a24" stroke="#7fe3a8" stroke-width="2"/>
+  <text x="972.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >T2sxZm1hX3NpZ25h…</text>
+  <path d="M830 136 v10 h284 v-10" fill="none" stroke="#7fe3a8" stroke-width="1.5"/>
+  <line x1="972.0" y1="146" x2="972.0" y2="158" stroke="#7fe3a8" stroke-width="1.5"/>
+  <text x="972.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#7fe3a8" text-anchor="middle" font-weight="bold" letter-spacing="2">FIRMA</text>
+  <text x="972.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >HMAC(header.payload, secreto)</text>
+  <text x="972.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >detecta si lo modificaron</text>
+  <rect x="151.0" y="308" width="860" height="40" rx="20" fill="#1a0e2b" stroke="#ff9d8a" stroke-width="1.5"/>
+  <text x="581.0" y="334" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#ff9d8a" text-anchor="middle" font-weight="normal" >⚠  El payload está codificado (base64url), NO cifrado: cualquiera puede leerlo</text>
+</svg>

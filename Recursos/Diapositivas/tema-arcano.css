@@ -387,3 +387,13 @@ html, body {
   right: 34px;
   bottom: 26px;
 }
+
+/* ---------- Imágenes y diagramas SVG ---------- */
+.reveal .slides section img {
+  max-height: 470px;
+  max-width: 100%;
+  width: auto;
+  border: 0;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  border-radius: 14px;
+}

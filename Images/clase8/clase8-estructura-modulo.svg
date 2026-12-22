@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 496" width="1200" height="496">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#1d0f33"/><stop offset="1" stop-color="#0b0712"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="492" rx="14" fill="url(#glow)" stroke="#c99a5b" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="476" rx="10" fill="none" stroke="#8a6233" stroke-width="1" opacity="0.7"/>
+  <rect x="22" y="28" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="52" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233"></tspan><tspan fill="#f1d9a7" font-weight="bold">src/features/&lt;modulo&gt;/</tspan></text>
+  <text x="44" y="88" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">├─ </tspan><tspan fill="#ece3d3" font-weight="normal">shared/schemas/&lt;entidad&gt;.schema.ts</tspan></text>
+  <line x1="465.0" y1="82" x2="596" y2="82" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="88" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >CONTRATO zod puro (front + back)</text>
+  <rect x="22" y="100" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="124" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">├─ </tspan><tspan fill="#f1d9a7" font-weight="bold">backend/</tspan></text>
+  <text x="44" y="160" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">│  ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">dtos/&lt;entidad&gt;.dto.ts</tspan></text>
+  <line x1="355.0" y1="154" x2="596" y2="154" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="160" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >select público + toDto</text>
+  <rect x="22" y="172" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="196" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">│  ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">controllers/&lt;entidad&gt;/crud/&lt;verbo&gt;.ts</tspan></text>
+  <line x1="531.0" y1="190" x2="596" y2="190" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="196" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >requireRoles + requireSameOrigin + zod</text>
+  <text x="44" y="232" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">│  ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">services/&lt;entidad&gt;/crud/&lt;verbo&gt;.ts</tspan></text>
+  <line x1="498.0" y1="226" x2="596" y2="226" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="232" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >reglas + Prisma</text>
+  <rect x="22" y="244" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="268" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">│  └─ </tspan><tspan fill="#ece3d3" font-weight="normal">services/&lt;entidad&gt;/&lt;accion&gt;.ts</tspan></text>
+  <line x1="454.0" y1="262" x2="596" y2="262" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="268" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >acciones que no son CRUD</text>
+  <text x="44" y="304" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">└─ </tspan><tspan fill="#f1d9a7" font-weight="bold">frontend/</tspan></text>
+  <line x1="190.0" y1="298" x2="596" y2="298" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="304" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >componentes cliente</text>
+  <rect x="22" y="316" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="340" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233"></tspan><tspan fill="#f1d9a7" font-weight="bold">src/app/</tspan></text>
+  <line x1="146.0" y1="334" x2="596" y2="334" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="340" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >solo enruta: route.ts re-exporta</text>
+  <text x="44" y="376" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233"></tspan><tspan fill="#f1d9a7" font-weight="bold">src/shared/lib/</tspan></text>
+  <line x1="223.0" y1="370" x2="596" y2="370" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="376" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >prisma, access, api-error, origin…</text>
+  <rect x="44" y="436" width="122" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="105.0" y="461" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >route.ts</text>
+  <text x="188" y="462" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="22" fill="#c99a5b" text-anchor="middle" font-weight="normal" >→</text>
+  <rect x="210" y="436" width="144" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="282.0" y="461" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >controller</text>
+  <text x="376" y="462" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="22" fill="#c99a5b" text-anchor="middle" font-weight="normal" >→</text>
+  <rect x="398" y="436" width="111" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="453.5" y="461" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >service</text>
+  <text x="531" y="462" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="22" fill="#c99a5b" text-anchor="middle" font-weight="normal" >→</text>
+  <rect x="553" y="436" width="100" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="603.0" y="461" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >Prisma</text>
+</svg>

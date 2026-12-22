@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 604" width="1200" height="604">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#1d0f33"/><stop offset="1" stop-color="#0b0712"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="600" rx="14" fill="url(#glow)" stroke="#c99a5b" stroke-width="2"/>
+  <rect x="10" y="10" width="1180" height="584" rx="10" fill="none" stroke="#8a6233" stroke-width="1" opacity="0.7"/>
+  <rect x="22" y="28" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="52" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233"></tspan><tspan fill="#f1d9a7" font-weight="bold">src/</tspan></text>
+  <text x="44" y="88" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">├─ </tspan><tspan fill="#ece3d3" font-weight="normal">auth.ts</tspan></text>
+  <line x1="168.0" y1="82" x2="596" y2="82" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="88" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >configura Auth.js</text>
+  <rect x="22" y="100" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="124" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">├─ </tspan><tspan fill="#ece3d3" font-weight="normal">types/next-auth.d.ts</tspan></text>
+  <line x1="311.0" y1="118" x2="596" y2="118" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="124" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >tipo de session.user.id</text>
+  <text x="44" y="160" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">├─ </tspan><tspan fill="#ece3d3" font-weight="normal">app/api/auth/[...nextauth]/route.ts</tspan></text>
+  <line x1="476.0" y1="154" x2="596" y2="154" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="160" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >endpoints de Auth.js</text>
+  <rect x="22" y="172" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="196" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">├─ </tspan><tspan fill="#ece3d3" font-weight="normal">app/api/users/route.ts</tspan></text>
+  <line x1="333.0" y1="190" x2="596" y2="190" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="196" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >GET · POST /api/users</text>
+  <text x="44" y="232" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">└─ </tspan><tspan fill="#f1d9a7" font-weight="bold">features/users/</tspan></text>
+  <rect x="22" y="244" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="268" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">   ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">shared/schemas/user.schema.ts</tspan></text>
+  <line x1="443.0" y1="262" x2="596" y2="262" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="268" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >loginSchema · createUserSchema · userDtoSchema</text>
+  <text x="44" y="304" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">   └─ </tspan><tspan fill="#f1d9a7" font-weight="bold">backend/</tspan></text>
+  <rect x="22" y="316" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="340" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">      ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">dtos/user.dto.ts</tspan></text>
+  <line x1="333.0" y1="334" x2="596" y2="334" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="340" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >userSelect · toUserDto</text>
+  <text x="44" y="376" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">      ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">controllers/user/crud/create.ts</tspan></text>
+  <line x1="498.0" y1="370" x2="596" y2="370" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="376" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >POST /api/users (solo ADMIN)</text>
+  <rect x="22" y="388" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="412" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">      ├─ </tspan><tspan fill="#ece3d3" font-weight="normal">services/user/crud/create.ts</tspan></text>
+  <line x1="465.0" y1="406" x2="596" y2="406" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="412" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >crear cuenta STAFF</text>
+  <text x="44" y="448" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233">      └─ </tspan><tspan fill="#ece3d3" font-weight="normal">services/user/verify-credentials.ts</tspan></text>
+  <line x1="542.0" y1="442" x2="596" y2="442" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="448" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >comprobar correo + contraseña</text>
+  <rect x="22" y="460" width="1156" height="36" rx="6" fill="#ffffff" opacity="0.025"/>
+  <text x="44" y="484" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" xml:space="preserve"><tspan fill="#8a6233"></tspan><tspan fill="#f1d9a7" font-weight="bold">prisma/seed.ts</tspan></text>
+  <line x1="212.0" y1="478" x2="596" y2="478" stroke="#8a6233" stroke-width="1" stroke-dasharray="2 6"/>
+  <text x="610" y="484" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#b394e0" text-anchor="start" font-weight="normal" >primer ADMIN</text>
+  <rect x="44" y="544" width="221" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="154.5" y="569" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >auth.ts configura</text>
+  <text x="287" y="570" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="22" fill="#c99a5b" text-anchor="middle" font-weight="normal" >→</text>
+  <rect x="309" y="544" width="232" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="425.0" y="569" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >el contrato valida</text>
+  <text x="563" y="570" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="22" fill="#c99a5b" text-anchor="middle" font-weight="normal" >→</text>
+  <rect x="585" y="544" width="254" height="38" rx="19" fill="#24123d" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="712.0" y="569" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="17" fill="#f1d9a7" text-anchor="middle" font-weight="normal" >el servicio verifica</text>
+</svg>

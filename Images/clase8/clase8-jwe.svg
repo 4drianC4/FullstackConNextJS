@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1234 400" width="1234" height="400">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#1d0f33"/><stop offset="1" stop-color="#0b0712"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="1230" height="396" rx="14" fill="url(#glow)" stroke="#c99a5b" stroke-width="2"/>
+  <rect x="10" y="10" width="1214" height="380" rx="10" fill="none" stroke="#8a6233" stroke-width="1" opacity="0.7"/>
+  <rect x="40" y="58" width="215" height="64" rx="8" fill="#24123d" stroke="#b394e0" stroke-width="2"/>
+  <text x="147.5" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >eyJhbGciOiJk…</text>
+  <path d="M48 136 v10 h199 v-10" fill="none" stroke="#b394e0" stroke-width="1.5"/>
+  <line x1="147.5" y1="146" x2="147.5" y2="158" stroke="#b394e0" stroke-width="1.5"/>
+  <text x="147.5" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#b394e0" text-anchor="middle" font-weight="bold" letter-spacing="2">HEADER</text>
+  <text x="147.5" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >alg: dir</text>
+  <text x="147.5" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >enc: A256CBC-HS512</text>
+  <text x="268.0" y="100.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" fill="#f1d9a7" text-anchor="middle" font-weight="bold" >.</text>
+  <rect x="281" y="58" width="170" height="64" rx="8" fill="#120b1c" stroke="#b394e0" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="366.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >(vacía)</text>
+  <path d="M289 136 v10 h154 v-10" fill="none" stroke="#b394e0" stroke-width="1.5"/>
+  <line x1="366.0" y1="146" x2="366.0" y2="158" stroke="#b394e0" stroke-width="1.5"/>
+  <text x="366.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#b394e0" text-anchor="middle" font-weight="bold" letter-spacing="2">CLAVE</text>
+  <text x="366.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >con «dir» se usa</text>
+  <text x="366.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >la clave derivada</text>
+  <text x="366.0" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >de AUTH_SECRET</text>
+  <text x="464.0" y="100.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" fill="#f1d9a7" text-anchor="middle" font-weight="bold" >.</text>
+  <rect x="477" y="58" width="165" height="64" rx="8" fill="#121e33" stroke="#9fc4ff" stroke-width="2"/>
+  <text x="559.5" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >3q2-7wX…</text>
+  <path d="M485 136 v10 h149 v-10" fill="none" stroke="#9fc4ff" stroke-width="1.5"/>
+  <line x1="559.5" y1="146" x2="559.5" y2="158" stroke="#9fc4ff" stroke-width="1.5"/>
+  <text x="559.5" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#9fc4ff" text-anchor="middle" font-weight="bold" letter-spacing="2">IV</text>
+  <text x="559.5" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >vector inicial</text>
+  <text x="559.5" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >aleatorio en</text>
+  <text x="559.5" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >cada token</text>
+  <text x="655.0" y="100.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" fill="#f1d9a7" text-anchor="middle" font-weight="bold" >.</text>
+  <rect x="668" y="58" width="330" height="64" rx="8" fill="#2e2210" stroke="#c99a5b" stroke-width="2"/>
+  <text x="833.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >OtmmjGv4PE5M8T8A…</text>
+  <path d="M676 136 v10 h314 v-10" fill="none" stroke="#c99a5b" stroke-width="1.5"/>
+  <line x1="833.0" y1="146" x2="833.0" y2="158" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="833.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#c99a5b" text-anchor="middle" font-weight="bold" letter-spacing="2">CONTENIDO</text>
+  <text x="833.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >los claims cifrados con AES-256</text>
+  <text x="833.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >ilegible sin AUTH_SECRET</text>
+  <text x="1011.0" y="100.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="34" fill="#f1d9a7" text-anchor="middle" font-weight="bold" >.</text>
+  <rect x="1024" y="58" width="170" height="64" rx="8" fill="#2e1220" stroke="#f39ab5" stroke-width="2"/>
+  <text x="1109.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >Xc9vR2…</text>
+  <path d="M1032 136 v10 h154 v-10" fill="none" stroke="#f39ab5" stroke-width="1.5"/>
+  <line x1="1109.0" y1="146" x2="1109.0" y2="158" stroke="#f39ab5" stroke-width="1.5"/>
+  <text x="1109.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#f39ab5" text-anchor="middle" font-weight="bold" letter-spacing="2">TAG</text>
+  <text x="1109.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >HMAC-SHA-512</text>
+  <text x="1109.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >detecta cualquier</text>
+  <text x="1109.0" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >modificación</text>
+  <rect x="187.0" y="338" width="860" height="40" rx="20" fill="#1a0e2b" stroke="#7fe3a8" stroke-width="1.5"/>
+  <text x="617.0" y="364" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#7fe3a8" text-anchor="middle" font-weight="normal" >Auth.js usa JWE: solo el servidor, con AUTH_SECRET, puede leer el contenido</text>
+</svg>

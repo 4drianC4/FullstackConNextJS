@@ -60,10 +60,7 @@ Un **JWT** (JSON Web Token) es un JSON con datos (*claims*) empaquetado en texto
 
 **JWS — firmado (3 partes)**
 
-```text
-eyJhbGciOiJIUzI1NiJ9 . eyJzdWIiOiIxMjMiLCJleHAiOjE3OTd9 . T2sxZm1hX3NpZ25hdHVyZQ
-      header                      payload                         firma
-```
+![[clase8-jws.svg]]
 
 - `header`: algoritmo (`{"alg":"HS256"}`).
 - `payload`: los claims (`sub`, `exp`…).
@@ -72,9 +69,7 @@ eyJhbGciOiJIUzI1NiJ9 . eyJzdWIiOiIxMjMiLCJleHAiOjE3OTd9 . T2sxZm1hX3NpZ25hdHVyZQ
 
 **JWE — cifrado (5 partes)** ← **el que usa Auth.js**
 
-```text
-header . clave . iv . contenido-cifrado . tag
-```
+![[clase8-jwe.svg]]
 
 | Parte | Qué es |
 | --- | --- |
@@ -215,38 +210,13 @@ La pregunta es: **¿dónde se guarda la prueba de quién eres, y quién puede le
 
 ### 7.1 Estructura de un módulo
 
-```text
-src/features/<modulo>/
-├─ shared/schemas/<entidad>.schema.ts        # CONTRATO zod puro (front + back)
-├─ backend/
-│  ├─ dtos/<entidad>.dto.ts                  # select público + toDto
-│  ├─ controllers/<entidad>/crud/<verbo>.ts  # requireRoles + requireSameOrigin + zod
-│  ├─ services/<entidad>/crud/<verbo>.ts     # reglas + Prisma
-│  └─ services/<entidad>/<accion>.ts         # acciones que no son CRUD
-└─ frontend/                                 # componentes cliente
-src/app/                                     # SOLO enruta (route.ts re-exporta)
-src/shared/lib/                              # prisma, access, api-error, origin…
-```
+![[clase8-estructura-modulo.svg]]
 
 **Flujo**: `route.ts → controller → service → Prisma`. Todo archivo de `backend/` empieza con `import "server-only"`. Los imports usan `@/…`.
 
 ### 7.2 Archivos de autenticación
 
-```text
-src/
-├─ auth.ts                                     # configuración de Auth.js
-├─ types/next-auth.d.ts                        # tipo de session.user.id
-├─ app/api/auth/[...nextauth]/route.ts         # endpoints de Auth.js
-├─ app/api/users/route.ts                      # GET y POST /api/users
-└─ features/users/
-   ├─ shared/schemas/user.schema.ts            # loginSchema, createUserSchema, userDtoSchema
-   └─ backend/
-      ├─ dtos/user.dto.ts                      # userSelect, toUserDto
-      ├─ controllers/user/crud/create.ts       # POST /api/users (solo ADMIN)
-      ├─ services/user/crud/create.ts          # crear cuenta STAFF
-      └─ services/user/verify-credentials.ts   # comprobar correo + contraseña
-prisma/seed.ts                                 # primer ADMIN
-```
+![[clase8-archivos-auth.svg]]
 
 Reparto de responsabilidades: `auth.ts` **configura** Auth.js, el **contrato** valida y el **servicio** verifica contra la base.
 
