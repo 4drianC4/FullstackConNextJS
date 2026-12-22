@@ -181,7 +181,7 @@ La pregunta es: **¿dónde se guarda la prueba de quién eres, y quién puede le
 | Dónde                          | Navegador, legible por JS               | Navegador, cookie `HttpOnly`             | Servidor; la cookie solo trae un id |
 | Un XSS puede robarla           | Sí                                      | No (aunque puede actuar desde la página) | No                                  |
 | Quién lee el contenido         | Cualquiera                              | Solo el servidor                         | Solo el servidor                    |
-| Cerrar la sesión de alguien ya | No                                      | No hasta `exp`                           | Sí: borrar la fila                  |
+| Cerrar la sesión de alguien al instante (p. ej. al desactivarlo) | No: el token sigue en su navegador | No: el token sigue válido hasta `exp` | Sí: se borra su sesión en la base |
 | Coste por petición             | Ninguno                                 | Descifrar (CPU)                          | Una consulta                        |
 | Escalar a varias instancias    | Fácil                                   | Fácil (no guarda estado)                 | Necesita un almacén compartido      |
 

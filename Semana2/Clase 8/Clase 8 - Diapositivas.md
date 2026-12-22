@@ -207,7 +207,7 @@ flowchart LR
 | Dónde | navegador, JS la lee | navegador, `HttpOnly` | servidor |
 | XSS la roba | sí | no | no |
 | Quién lee el contenido | cualquiera | solo el servidor | solo el servidor |
-| Anular ya | no | no hasta `exp` | sí |
+| Cerrar su sesión al instante | no | no: vale hasta `exp` | sí: se borra |
 | Coste por petición | nada | descifrar | una consulta |
 | Varias instancias | fácil | fácil | almacén compartido |
 
