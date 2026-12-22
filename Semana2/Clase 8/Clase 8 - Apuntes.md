@@ -16,19 +16,6 @@ tags:
 > [!abstract] Objetivo
 > Entender qué es un JWT, cómo lo protege Auth.js y dónde viven la sesión y el token, y ver cómo el proyecto **Disco** autentica al personal **sin guardar ni devolver nunca la contraseña**.
 
-## Agenda (60 min)
-
-| Min   | Bloque                                                  |
-| ----- | ------------------------------------------------------- |
-| 0–5   | Objetivo                                                |
-| 5–12  | Identidad, credencial, sesión · hash de contraseñas     |
-| 12–24 | **JWT**: estructura, cómo lo aplica Auth.js, cómo se protege |
-| 24–30 | Cookie · dónde viven sesión y token · cliente vs servidor |
-| 30–43 | Arquitectura y código en Disco                          |
-| 43–51 | Demo: login y abrir el token                            |
-| 51–57 | Caso: cuenta desactivada con cookie válida              |
-| 57–60 | Tarea y criterios                                       |
-
 ---
 
 ## 1. Tres palabras que no son lo mismo
@@ -189,14 +176,14 @@ flowchart LR
 
 La pregunta es: **¿dónde se guarda la prueba de quién eres, y quién puede leerla, cambiarla o anularla?**
 
-| | Cliente sin protección (`localStorage`) | **Cookie con token cifrado (Disco)** | Sesión en servidor (BD) |
-| --- | --- | --- | --- |
-| Dónde | Navegador, legible por JS | Navegador, cookie `HttpOnly` | Servidor; la cookie solo trae un id |
-| Un XSS puede robarla | Sí | No (aunque puede actuar desde la página) | No |
-| Quién lee el contenido | Cualquiera | Solo el servidor | Solo el servidor |
-| Cerrar la sesión de alguien ya | No | No hasta `exp` | Sí: borrar la fila |
-| Coste por petición | Ninguno | Descifrar (CPU) | Una consulta |
-| Escalar a varias instancias | Fácil | Fácil (no guarda estado) | Necesita un almacén compartido |
+|                                | Cliente sin protección (`localStorage`) | **Cookie con token cifrado (Disco)**     | Sesión en servidor (BD)             |
+| ------------------------------ | --------------------------------------- | ---------------------------------------- | ----------------------------------- |
+| Dónde                          | Navegador, legible por JS               | Navegador, cookie `HttpOnly`             | Servidor; la cookie solo trae un id |
+| Un XSS puede robarla           | Sí                                      | No (aunque puede actuar desde la página) | No                                  |
+| Quién lee el contenido         | Cualquiera                              | Solo el servidor                         | Solo el servidor                    |
+| Cerrar la sesión de alguien ya | No                                      | No hasta `exp`                           | Sí: borrar la fila                  |
+| Coste por petición             | Ninguno                                 | Descifrar (CPU)                          | Una consulta                        |
+| Escalar a varias instancias    | Fácil                                   | Fácil (no guarda estado)                 | Necesita un almacén compartido      |
 
 - **Del lado del cliente** = el dato vive en el navegador. Es más simple y escala, pero el servidor no puede "recogerlo".
 - **Del lado del servidor** = el dato vive en tu infraestructura. Puedes revocarlo cuando quieras, a cambio de una consulta por petición.

@@ -22,21 +22,6 @@ note: 0–5 min. Objetivo: entender qué es un JWT, cómo lo protege Auth.js, d�
 
 ---
 
-## Hoy
-
-| Min | Bloque |
-| --- | --- |
-| 0–5 | Objetivo |
-| 5–12 | Identidad · hash de contraseñas |
-| 12–24 | **JWT**: estructura, Auth.js, seguridad |
-| 24–30 | Cookie · sesión vs token · cliente vs servidor |
-| 30–43 | Arquitectura y código en Disco |
-| 43–51 | Demo: login y abrir el token |
-| 51–57 | Caso: cuenta desactivada |
-| 57–60 | Tarea |
-
----
-
 ## Tres palabras distintas
 
 <div class="cartas">
