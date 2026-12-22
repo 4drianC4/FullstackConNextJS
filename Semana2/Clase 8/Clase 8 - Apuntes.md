@@ -147,12 +147,12 @@ Con `A256CBC-HS512` y un secreto aleatorio, **descifrarlo o falsificarlo por fue
 
 La cookie lleva **solo el token**. El token lleva **solo identidad**.
 
-| ✅ Sí | ❌ Nunca |
-| --- | --- |
-| `sub` (id) | contraseña o `passwordHash` |
-| `name`, `email` (para mostrar) | rol o permisos (pueden cambiar mientras la cookie vive) |
-| `iat`, `exp`, `jti` (automáticos) | `active` (es estado actual: se consulta en la base) |
-|  | datos personales extra, tokens de otras APIs |
+| Sí                                | Nunca                                                   |
+| --------------------------------- | ------------------------------------------------------- |
+| `sub` (id)                        | contraseña o `passwordHash`                             |
+| `name`, `email` (para mostrar)    | rol o permisos (pueden cambiar mientras la cookie vive) |
+| `iat`, `exp`, `jti` (automáticos) | `active` (es estado actual: se consulta en la base)     |
+|                                   | datos personales extra, tokens de otras APIs            |
 
 Atributos que Auth.js pone a la cookie (en `@auth/core`):
 
