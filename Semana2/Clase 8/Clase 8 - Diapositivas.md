@@ -48,6 +48,16 @@ note: 5–8 min.
 
 note: 8–12 min. Remarcar que son dos protecciones distintas: esto responde a "cómo evito que rompan el hash".
 
+--
+
+## Anatomía de un hash bcrypt
+
+![[clase8-bcrypt.svg]]
+
+El salt **no es secreto**: viaja dentro de `passwordHash`
+
+note: Generar uno en vivo con node -e y señalar las 4 partes. Son 60 caracteres. Coste 12 hoy; se sube cuando el hardware sea más rápido. El salt evita tablas precalculadas y que dos contraseñas iguales coincidan; el coste frena la fuerza bruta. Lo que protege es la combinación, no esconder el salt.
+
 ---
 
 <!-- slide class="seccion" -->

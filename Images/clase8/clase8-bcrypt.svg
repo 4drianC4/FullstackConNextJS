@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1238 400" width="1238" height="400">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0" stop-color="#1d0f33"/><stop offset="1" stop-color="#0b0712"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="1234" height="396" rx="14" fill="url(#glow)" stroke="#c99a5b" stroke-width="2"/>
+  <rect x="10" y="10" width="1218" height="380" rx="10" fill="none" stroke="#8a6233" stroke-width="1" opacity="0.7"/>
+  <rect x="40" y="58" width="190" height="64" rx="8" fill="#24123d" stroke="#b394e0" stroke-width="2"/>
+  <text x="135.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >$2b$</text>
+  <path d="M48 136 v10 h174 v-10" fill="none" stroke="#b394e0" stroke-width="1.5"/>
+  <line x1="135.0" y1="146" x2="135.0" y2="158" stroke="#b394e0" stroke-width="1.5"/>
+  <text x="135.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#b394e0" text-anchor="middle" font-weight="bold" letter-spacing="2">VERSIÓN</text>
+  <text x="135.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >algoritmo bcrypt</text>
+  <text x="135.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >($2a$ y $2y$ son</text>
+  <text x="135.0" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >variantes antiguas)</text>
+  <rect x="236" y="58" width="190" height="64" rx="8" fill="#121e33" stroke="#9fc4ff" stroke-width="2"/>
+  <text x="331.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >12$</text>
+  <path d="M244 136 v10 h174 v-10" fill="none" stroke="#9fc4ff" stroke-width="1.5"/>
+  <line x1="331.0" y1="146" x2="331.0" y2="158" stroke="#9fc4ff" stroke-width="1.5"/>
+  <text x="331.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#9fc4ff" text-anchor="middle" font-weight="bold" letter-spacing="2">COSTE</text>
+  <text x="331.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >2¹² = 4096 rondas</text>
+  <text x="331.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >cada +1 duplica</text>
+  <text x="331.0" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >el tiempo</text>
+  <rect x="432" y="58" width="330" height="64" rx="8" fill="#0f2a24" stroke="#7fe3a8" stroke-width="2"/>
+  <text x="597.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >z/CDmifb5pRd07DNMmDbue</text>
+  <path d="M440 136 v10 h314 v-10" fill="none" stroke="#7fe3a8" stroke-width="1.5"/>
+  <line x1="597.0" y1="146" x2="597.0" y2="158" stroke="#7fe3a8" stroke-width="1.5"/>
+  <text x="597.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#7fe3a8" text-anchor="middle" font-weight="bold" letter-spacing="2">SALT</text>
+  <text x="597.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >22 caracteres = 16 bytes</text>
+  <text x="597.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >aleatorios, nuevo en</text>
+  <text x="597.0" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >cada bcrypt.hash()</text>
+  <rect x="768" y="58" width="430" height="64" rx="8" fill="#2e2210" stroke="#c99a5b" stroke-width="2"/>
+  <text x="983.0" y="97.0" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="19" fill="#ece3d3" text-anchor="middle" font-weight="normal" >4zlR1tSM5jy3ZW3hjtqYwrDcoPaUGt2</text>
+  <path d="M776 136 v10 h414 v-10" fill="none" stroke="#c99a5b" stroke-width="1.5"/>
+  <line x1="983.0" y1="146" x2="983.0" y2="158" stroke="#c99a5b" stroke-width="1.5"/>
+  <text x="983.0" y="184" font-family="Cinzel, 'DejaVu Serif', Georgia, serif" font-size="18" fill="#c99a5b" text-anchor="middle" font-weight="bold" letter-spacing="2">HASH</text>
+  <text x="983.0" y="212" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >31 caracteres</text>
+  <text x="983.0" y="236" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >resultado de contraseña + salt</text>
+  <text x="983.0" y="260" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="16" fill="#ece3d3" text-anchor="middle" font-weight="normal" >+ coste (no se puede revertir)</text>
+  <rect x="189.0" y="338" width="860" height="40" rx="20" fill="#1a0e2b" stroke="#7fe3a8" stroke-width="1.5"/>
+  <text x="619.0" y="364" font-family="'DejaVu Sans', 'Josefin Sans', 'Segoe UI', sans-serif" font-size="17" fill="#7fe3a8" text-anchor="middle" font-weight="normal" >compare() lee versión, coste y salt del propio texto y recalcula el hash</text>
+</svg>

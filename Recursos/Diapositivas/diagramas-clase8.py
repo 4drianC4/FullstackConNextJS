@@ -36,9 +36,9 @@ def text(x, y, s, size=16, fill=PERG, family=SANS, anchor="middle", weight="norm
             f'text-anchor="{anchor}" font-weight="{weight}" {extra}>{esc(s)}</text>')
 
 
-def token_diagram(name, parts, note, note_color, h=370):
+def token_diagram(name, parts, note, note_color, h=370, sep=".", gap=26):
     """parts: (ancho, texto base64, titulo, [lineas], color_borde, color_relleno, discontinuo)"""
-    gap, x, y, bh = 26, 40, 58, 64
+    x, y, bh = 40, 58, 64
     out = []
     centers = []
     for i, (w, tok, title, lines, stroke, fill, dashed) in enumerate(parts):
@@ -56,7 +56,8 @@ def token_diagram(name, parts, note, note_color, h=370):
             out.append(text(cx, y + bh + 90 + j * 24, line, 15 if fam == MONO else 16, PERG, fam))
         x += w
         if i < len(parts) - 1:
-            out.append(text(x + gap / 2, y + bh / 2 + 10, ".", 34, ORO_CLARO, MONO, weight="bold"))
+            if sep:
+                out.append(text(x + gap / 2, y + bh / 2 + 10, sep, 34, ORO_CLARO, MONO, weight="bold"))
             x += gap
     total = x + 40
     # nota inferior
@@ -87,6 +88,13 @@ w2 = token_diagram("clase8-jwe.svg", [
     (330, "OtmmjGv4PE5M8T8A…", "CONTENIDO", ["los claims cifrados con AES-256", "ilegible sin AUTH_SECRET"], *DATA, False),
     (170, "Xc9vR2…", "TAG", ["HMAC-SHA-512", "detecta cualquier", "modificación"], *TAG, False),
 ], "Auth.js usa JWE: solo el servidor, con AUTH_SECRET, puede leer el contenido", "#7fe3a8", h=400)
+
+w3 = token_diagram("clase8-bcrypt.svg", [
+    (190, "$2b$", "VERSIÓN", ["algoritmo bcrypt", "($2a$ y $2y$ son", "variantes antiguas)"], *SIGNED, False),
+    (190, "12$", "COSTE", ["2¹² = 4096 rondas", "cada +1 duplica", "el tiempo"], *IV, False),
+    (330, "z/CDmifb5pRd07DNMmDbue", "SALT", ["22 caracteres = 16 bytes", "aleatorios, nuevo en", "cada bcrypt.hash()"], *SIG, False),
+    (430, "4zlR1tSM5jy3ZW3hjtqYwrDcoPaUGt2", "HASH", ["31 caracteres", "resultado de contraseña + salt", "+ coste (no se puede revertir)"], *DATA, False),
+], "compare() lee versión, coste y salt del propio texto y recalcula el hash", "#7fe3a8", h=400, sep="", gap=6)
 
 
 def tree(name, rows, flow=None, comment_x=610):

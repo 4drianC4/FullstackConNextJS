@@ -34,6 +34,29 @@ La **cuenta** vive en la base (`User`). La **sesión** viaja en una cookie y cad
 - El hash también es sensible: no va en JSON, ni en logs, ni en el token. En la base el campo se llama `passwordHash`.
 - bcrypt solo usa **72 bytes** (no caracteres). La misma regla al crear cuenta y al entrar → vive en el **contrato**.
 
+### Partes de un hash bcrypt
+
+![[clase8-bcrypt.svg]]
+
+`bcrypt.hash("Secreta123", 12)` produce un texto de 60 caracteres con este formato: `$versión$coste$` + salt + hash.
+
+| Parte | Ejemplo | Qué es |
+| --- | --- | --- |
+| Versión | `$2b$` | Variante del algoritmo. `$2b$` es la actual; `$2a$` y `$2y$` son anteriores. |
+| Factor de coste | `12$` | Exponente: 2¹² = 4096 rondas. Cada +1 duplica el tiempo de cálculo (y el de un atacante). |
+| Salt | `z/CDmifb5pRd07DNMmDbue` | 22 caracteres = 16 bytes aleatorios, nuevos en cada `hash()`. Hace que dos contraseñas iguales den hashes distintos e inutiliza las tablas precalculadas. |
+| Hash | `4zlR1tSM5jy3ZW3hjtqYwrDcoPaUGt2` | 31 caracteres: el resultado de mezclar contraseña, salt y coste. No se puede revertir. |
+
+- Salt y hash usan el alfabeto base64 propio de bcrypt (`./A-Za-z0-9`) y van pegados, sin `$` entre ellos.
+- El salt **no es secreto**: se guarda dentro del propio texto. `bcrypt.compare(intento, hash)` lee de ahí versión, coste y salt, recalcula y compara.
+- La seguridad viene de que cada intento sea **lento** (coste) y **único por usuario** (salt). Si el hardware mejora, se sube el coste para los hashes nuevos.
+
+Para verlo en clase (desde la carpeta de Disco):
+
+```bash
+node -e 'console.log(require("bcryptjs").hashSync("Secreta123", 12))'
+```
+
 > [!note] Dos protecciones distintas
 > **bcrypt** protege la contraseña guardada en la base. **`AUTH_SECRET`** protege el token que viaja en la cookie. Son mecanismos y secretos diferentes.
 
