@@ -40,9 +40,9 @@ note: 0–5 min. Objetivo: entender qué es un JWT, cómo lo protege Auth.js, d�
 ## Tres palabras distintas
 
 <div class="cartas">
-<div class="carta"><div class="icono">🔮</div><div class="titulo">Autenticar</div>Comprobar quién eres</div>
-<div class="carta"><div class="icono">🗝️</div><div class="titulo">Credencial</div>La evidencia: correo + contraseña</div>
-<div class="carta"><div class="icono">📜</div><div class="titulo">Sesión</div>Seguir siendo "tú" sin reenviar la contraseña</div>
+<div class="carta"><div class="icono">🔮</div><div class="titulo">Autenticar</div><div class="texto">Comprobar quién eres</div></div>
+<div class="carta"><div class="icono">🗝️</div><div class="titulo">Credencial</div><div class="texto">La evidencia: correo + contraseña</div></div>
+<div class="carta"><div class="icono">📜</div><div class="titulo">Sesión</div><div class="texto">Seguir siendo "tú" sin reenviar la contraseña</div></div>
 </div>
 
 > La **cuenta** vive en la base. La **sesión** viaja en una cookie y caduca.
@@ -206,10 +206,10 @@ note: 24–26 min. Rol y active cambian mientras la cookie vive: se consultan en
 ## ¿Dónde vive cada cosa?
 
 <div class="cartas" style="--n:4">
-<div class="carta"><div class="icono">🍪</div><div class="titulo">Token</div>Navegador, en la cookie. Solo el servidor lo descifra</div>
-<div class="carta"><div class="icono">✨</div><div class="titulo">Sesión</div>En ningún almacén: el servidor la reconstruye en cada petición</div>
-<div class="carta"><div class="icono">🏰</div><div class="titulo">Cuenta</div>PostgreSQL: active y rol</div>
-<div class="carta"><div class="icono">🔑</div><div class="titulo">Secreto</div>.env del servidor</div>
+<div class="carta"><div class="icono">🍪</div><div class="titulo">Token</div><div class="texto">Navegador, en la cookie. Solo el servidor lo descifra</div></div>
+<div class="carta"><div class="icono">✨</div><div class="titulo">Sesión</div><div class="texto">En ningún almacén: el servidor la reconstruye en cada petición</div></div>
+<div class="carta"><div class="icono">🏰</div><div class="titulo">Cuenta</div><div class="texto">PostgreSQL: active y rol</div></div>
+<div class="carta"><div class="icono">🔑</div><div class="titulo">Secreto</div><div class="texto">.env del servidor</div></div>
 </div>
 
 > El **token** viaja. La **sesión** es lo que el servidor interpreta de él.
@@ -249,8 +249,8 @@ note: 28–30 min. Pregunta: ¿dónde está la prueba de quién eres y quién pu
 ## Disco combina ambos
 
 <div class="cartas" style="--n:2">
-<div class="carta"><div class="icono">🍪</div><div class="titulo">Cliente</div>La <strong>identidad</strong> viaja cifrada en la cookie: simple y sin estado</div>
-<div class="carta"><div class="icono">🏰</div><div class="titulo">Servidor</div>El <strong>estado vigente</strong> (active, rol) se consulta en cada operación</div>
+<div class="carta"><div class="icono">🍪</div><div class="titulo">Cliente</div><div class="texto">La <strong>identidad</strong> viaja cifrada en la cookie: simple y sin estado</div></div>
+<div class="carta"><div class="icono">🏰</div><div class="titulo">Servidor</div><div class="texto">El <strong>estado vigente</strong> (active, rol) se consulta en cada operación</div></div>
 </div>
 
 > El cliente puede **mostrar** según el rol. La **decisión** siempre es del servidor.
@@ -357,6 +357,8 @@ Acción **no CRUD** → junto a `crud/` · todo fallo → `null`
 note: 35 min. Único sitio donde se lee passwordHash.
 
 ---
+
+<!-- slide class="denso" -->
 
 ## `src/auth.ts`
 
@@ -472,6 +474,8 @@ POST → **302 siempre** · `cookies.txt` **es tu sesión** → `rm`
 note: 43–47 min.
 
 --
+
+<!-- slide class="denso" -->
 
 ## Demo · abrir el token
 

@@ -338,6 +338,9 @@ html, body {
   justify-content: center;
   gap: 0.35em;
 }
+.reveal .carta .texto { line-height: 1.35; }
+/* Diapositivas con mucho código: <!-- slide class="denso" --> */
+.reveal section.denso pre code { font-size: 0.86em; }
 .reveal .carta .icono { font-size: 2.6em; line-height: 1.1; filter: drop-shadow(0 0 12px rgba(179, 148, 224, 0.6)); }
 .reveal .carta .titulo {
   font-family: "Cinzel", serif;
