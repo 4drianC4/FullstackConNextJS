@@ -1,6 +1,7 @@
 ---
 theme: black
 highlightTheme: zenburn
+css: Recursos/Diapositivas/tema-arcano.css
 transition: slide
 progress: true
 slideNumber: true
@@ -8,21 +9,14 @@ width: 1280
 height: 720
 ---
 
-<style>
-.reveal pre code { font-size: 0.6em; line-height: 1.35; max-height: 580px; }
-.reveal table { font-size: 0.7em; }
-.reveal .small { font-size: 0.6em; opacity: 0.8; }
-.reveal .ok { color: #6ee7a0; }
-.reveal .bad { color: #ff7b7b; }
-.reveal blockquote { width: 85%; font-size: 0.85em; }
-</style>
+<!-- slide class="portada" -->
+
+<span class="sello">Semana II · Proyecto Disco</span>
 
 # Clase 8
 ## Autenticación y sesiones
 
-Proyecto Disco · Semana 2
-
-<span class="small">Next.js 16 · Auth.js v5 · bcrypt · Prisma 7</span>
+<span class="runa">Next.js 16 · Auth.js v5 · bcrypt · Prisma 7</span>
 
 note: 0–5 min. Objetivo: el personal entra con correo y contraseña sin que guardemos ni devolvamos nunca la contraseña, y cada archivo en su sitio dentro de features/users.
 
@@ -44,9 +38,11 @@ note: 0–5 min. Objetivo: el personal entra con correo y contraseña sin que gu
 
 ## Tres palabras distintas
 
-- **Autenticar**: comprobar quién eres <!-- element class="fragment" -->
-- **Credencial**: la evidencia (correo + contraseña) <!-- element class="fragment" -->
-- **Sesión**: seguir siendo "tú" sin reenviar la contraseña <!-- element class="fragment" -->
+<div class="cartas">
+<div class="carta"><div class="icono">🔮</div><div class="titulo">Autenticar</div>Comprobar quién eres</div>
+<div class="carta"><div class="icono">🗝️</div><div class="titulo">Credencial</div>La evidencia: correo + contraseña</div>
+<div class="carta"><div class="icono">📜</div><div class="titulo">Sesión</div>Seguir siendo "tú" sin reenviar la contraseña</div>
+</div>
 
 > La **cuenta** vive en la base. La **sesión** vive en una cookie y caduca.
 
@@ -92,6 +88,8 @@ note: 15–19 min. No implementamos nuestro propio JWT. Nada en localStorage.
 note: 19–22 min.
 
 ---
+
+<!-- slide class="seccion" -->
 
 ## Arquitectura Disco
 
@@ -394,6 +392,10 @@ note: 50–57 min. Por eso desactivamos y no borramos: borrar rompe el historial
 
 ---
 
+<!-- slide class="portada" -->
+
 # ¿Preguntas?
 
-Próxima: **Clase 9 — Autorización y protección de operaciones**
+<span class="sello">Próxima · Clase 9</span>
+
+Autorización y protección de operaciones

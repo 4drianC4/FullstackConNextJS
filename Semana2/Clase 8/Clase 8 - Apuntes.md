@@ -18,15 +18,15 @@ tags:
 
 ## Agenda (60 min)
 
-| Min | Bloque |
-| --- | --- |
-| 0–5 | Objetivo y repaso |
-| 5–15 | Identidad, credencial, sesión. Hash ≠ cifrado |
-| 15–22 | Cookies y JWT |
-| 22–42 | **Arquitectura del proyecto + código** |
-| 42–50 | Demo: seed + login (Bruno o `curl`) |
-| 50–57 | Caso: cuenta desactivada con cookie válida |
-| 57–60 | Tarea y criterios |
+| Min   | Bloque                                        |
+| ----- | --------------------------------------------- |
+| 0–5   | Objetivo y repaso                             |
+| 5–15  | Identidad, credencial, sesión. Hash ≠ cifrado |
+| 15–22 | Cookies y JWT                                 |
+| 22–42 | **Arquitectura del proyecto + código**        |
+| 42–50 | Demo: seed + login (Bruno o `curl`)           |
+| 50–57 | Caso: cuenta desactivada con cookie válida    |
+| 57–60 | Tarea y criterios                             |
 
 ---
 

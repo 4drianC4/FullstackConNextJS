@@ -1,0 +1,362 @@
+/* ==========================================================================
+   Tema "Arcano" para Advanced Slides (reveal.js)
+   Negro profundo + oro viejo + púrpura místico. Marco ornamental fijo.
+
+   Uso en el frontmatter de una presentación:
+     ---
+     theme: black
+     css: Recursos/Diapositivas/tema-arcano.css
+     width: 1280
+     height: 720
+     ---
+
+   Clases de diapositiva:  <!-- slide class="portada" -->
+                           <!-- slide class="seccion" -->
+   Utilidades en el texto: .ok .bad .small .runa .sello .cartas > .carta
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@500;700&family=Josefin+Sans:wght@300;400;600&family=JetBrains+Mono:wght@400;600&display=swap");
+
+:root {
+  --oro: #c99a5b;
+  --oro-claro: #f1d9a7;
+  --oro-oscuro: #8a6233;
+  --purpura: #6b35a8;
+  --purpura-claro: #b394e0;
+  --purpura-noche: #170c26;
+  --tinta: #050308;
+  --pergamino: #ece3d3;
+
+  --r-background-color: var(--tinta);
+  --r-main-font: "Josefin Sans", "Segoe UI", sans-serif;
+  --r-main-font-size: 34px;
+  --r-main-color: var(--pergamino);
+  --r-heading-font: "Cinzel", "Times New Roman", serif;
+  --r-heading-color: var(--oro);
+  --r-heading-text-transform: none;
+  --r-heading-letter-spacing: 0.04em;
+  --r-heading-font-weight: 700;
+  --r-code-font: "JetBrains Mono", "Fira Code", monospace;
+  --r-link-color: var(--oro-claro);
+  --r-link-color-hover: #fff;
+  --r-selection-background-color: var(--purpura);
+}
+
+/* ---------- Fondo: noche con brillo púrpura y polvo de estrellas ---------- */
+.reveal-viewport,
+html, body {
+  background-color: var(--tinta);
+  background-image:
+    radial-gradient(ellipse 60% 45% at 50% 50%, rgba(107, 53, 168, 0.18), transparent 70%),
+    radial-gradient(1.5px 1.5px at 12% 22%, rgba(241, 217, 167, 0.7), transparent 60%),
+    radial-gradient(1px 1px at 82% 14%, rgba(241, 217, 167, 0.6), transparent 60%),
+    radial-gradient(1.5px 1.5px at 72% 84%, rgba(255, 255, 255, 0.5), transparent 60%),
+    radial-gradient(1px 1px at 24% 78%, rgba(255, 255, 255, 0.45), transparent 60%),
+    radial-gradient(1px 1px at 55% 8%, rgba(241, 217, 167, 0.5), transparent 60%),
+    radial-gradient(1px 1px at 92% 58%, rgba(255, 255, 255, 0.4), transparent 60%);
+}
+
+/* ---------- Marco ornamental (fijo mientras pasan las diapositivas) ---------- */
+.reveal .slides::before,
+.reveal .slides::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Doble filete dorado con esquinas redondeadas hacia dentro */
+.reveal .slides::before {
+  inset: 14px;
+  border: 1.5px solid var(--oro);
+  border-radius: 4px;
+  outline: 1px solid rgba(201, 154, 91, 0.45);
+  outline-offset: 10px;
+  background:
+    /* rayos laterales: un velo oscuro encima los desvanece hacia fuera */
+    radial-gradient(ellipse 100% 50% at 0% 50%, transparent 25%, var(--tinta) 80%) left 40px center / 170px 440px no-repeat,
+    repeating-conic-gradient(from 0deg at 0% 50%, rgba(201, 154, 91, 0.38) 0deg 0.7deg, transparent 0.7deg 8deg) left 40px center / 170px 440px no-repeat,
+    radial-gradient(ellipse 100% 50% at 100% 50%, transparent 25%, var(--tinta) 80%) right 40px center / 170px 440px no-repeat,
+    repeating-conic-gradient(from 180deg at 100% 50%, rgba(201, 154, 91, 0.38) 0deg 0.7deg, transparent 0.7deg 8deg) right 40px center / 170px 440px no-repeat,
+    /* esquinas: cuartos de círculo */
+    radial-gradient(circle at 0 0, transparent 26px, var(--oro) 27px, var(--oro) 28px, transparent 29px) top left / 46px 46px no-repeat,
+    radial-gradient(circle at 100% 0, transparent 26px, var(--oro) 27px, var(--oro) 28px, transparent 29px) top right / 46px 46px no-repeat,
+    radial-gradient(circle at 0 100%, transparent 26px, var(--oro) 27px, var(--oro) 28px, transparent 29px) bottom left / 46px 46px no-repeat,
+    radial-gradient(circle at 100% 100%, transparent 26px, var(--oro) 27px, var(--oro) 28px, transparent 29px) bottom right / 46px 46px no-repeat;
+}
+
+/* Barras punteadas arriba/abajo + rayos de luz en los laterales */
+.reveal .slides::after {
+  inset: 0;
+  background:
+    /* puntos arriba y abajo */
+    radial-gradient(circle, var(--oro) 1.6px, transparent 2.2px) center 5px / 22px 8px repeat-x,
+    radial-gradient(circle, var(--oro) 1.6px, transparent 2.2px) center calc(100% - 5px) / 22px 8px repeat-x;
+  -webkit-mask: linear-gradient(90deg, transparent 22%, #000 30%, #000 70%, transparent 78%);
+          mask: linear-gradient(90deg, transparent 22%, #000 30%, #000 70%, transparent 78%);
+}
+
+/* ---------- Tipografía ---------- */
+.reveal .slides section {
+  padding: 0 70px;
+  box-sizing: border-box;
+}
+
+.reveal h1, .reveal h2, .reveal h3 {
+  text-shadow: 0 0 18px rgba(201, 154, 91, 0.25);
+}
+
+.reveal h1 {
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: 2.4em;
+  line-height: 1.1;
+  background: linear-gradient(100deg, var(--oro-oscuro) 0%, var(--oro) 25%, var(--oro-claro) 50%, var(--oro) 75%, var(--oro-oscuro) 100%);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  filter: drop-shadow(0 0 14px rgba(201, 154, 91, 0.3));
+}
+
+.reveal h2 {
+  font-size: 1.45em;
+  margin-bottom: 0.55em;
+}
+
+/* Divisor con estrella bajo los títulos */
+.reveal h2::after {
+  content: "✦";
+  display: block;
+  margin: 0.25em auto 0;
+  width: 60%;
+  font-size: 0.4em;
+  line-height: 1;
+  color: var(--oro);
+  background: linear-gradient(90deg, transparent, var(--oro) 30%, transparent 46%, transparent 54%, var(--oro) 70%, transparent) center / 100% 1px no-repeat;
+}
+
+.reveal h3 {
+  font-size: 0.95em;
+  color: var(--purpura-claro);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.reveal p, .reveal li { line-height: 1.45; }
+.reveal strong { color: var(--oro-claro); font-weight: 600; }
+.reveal em { color: var(--purpura-claro); }
+.reveal a { border-bottom: 1px dotted var(--oro); }
+
+/* ---------- Listas con estrella ---------- */
+.reveal ul { list-style: none; }
+.reveal ul li { position: relative; padding-left: 1.1em; margin: 0.28em 0; }
+.reveal ul li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  font-size: 0.75em;
+  color: var(--oro);
+}
+.reveal ol li::marker { color: var(--oro); font-family: "Cinzel", serif; font-weight: 700; }
+
+/* Checkboxes de criterios */
+.reveal li input[type="checkbox"] { accent-color: var(--oro); transform: scale(1.3); margin-right: 0.4em; }
+.reveal ul li:has(> input[type="checkbox"])::before { content: none; }
+
+/* ---------- Código ---------- */
+.reveal code {
+  font-family: var(--r-code-font);
+  color: var(--oro-claro);
+  background: rgba(107, 53, 168, 0.28);
+  border: 1px solid rgba(179, 148, 224, 0.25);
+  border-radius: 4px;
+  padding: 0.05em 0.3em;
+  font-size: 0.85em;
+}
+
+.reveal pre {
+  width: 100%;
+  margin: 0.5em auto;
+  box-shadow: 0 0 0 1px var(--oro-oscuro), 0 0 0 5px var(--tinta), 0 0 0 6px rgba(201, 154, 91, 0.45), 0 18px 40px rgba(0, 0, 0, 0.6);
+  border-radius: 6px;
+  position: relative;
+}
+.reveal pre code {
+  background: linear-gradient(180deg, #120a1d, #0b0612) !important;
+  border: 0;
+  padding: 18px 22px;
+  font-size: 1em; /* el <pre> ya va a 0.55em en reveal */
+  line-height: 1.4;
+  max-height: 560px;
+  border-radius: 6px;
+  color: var(--pergamino);
+}
+
+/* Paleta de resaltado (sobre zenburn) */
+.reveal .hljs-keyword, .reveal .hljs-built_in, .reveal .hljs-meta { color: #d4a5ff; }
+.reveal .hljs-string, .reveal .hljs-regexp { color: #e9c48a; }
+.reveal .hljs-comment { color: #8e7f9f; font-style: italic; }
+.reveal .hljs-title, .reveal .hljs-title.function_ { color: #ffd98a; }
+.reveal .hljs-number, .reveal .hljs-literal { color: #f39ab5; }
+.reveal .hljs-attr, .reveal .hljs-property, .reveal .hljs-variable { color: #b8d4ff; }
+.reveal .hljs-type, .reveal .hljs-class { color: #9fe0c6; }
+
+/* ---------- Tablas ---------- */
+.reveal table {
+  font-size: 0.7em;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--oro-oscuro);
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 0 0 4px var(--tinta), 0 0 0 5px rgba(201, 154, 91, 0.4);
+}
+.reveal table th {
+  font-family: "Cinzel", serif;
+  color: var(--oro-claro);
+  background: linear-gradient(180deg, rgba(107, 53, 168, 0.55), rgba(107, 53, 168, 0.3));
+  border-bottom: 1px solid var(--oro) !important;
+}
+.reveal table td { border-bottom: 1px solid rgba(201, 154, 91, 0.18) !important; }
+.reveal table tr:nth-child(even) td { background: rgba(255, 255, 255, 0.03); }
+.reveal table th, .reveal table td { padding: 0.45em 0.9em; }
+
+/* ---------- Citas: pergamino arcano ---------- */
+.reveal blockquote {
+  width: 82%;
+  font-size: 0.85em;
+  font-style: normal;
+  padding: 0.7em 1.2em;
+  background: linear-gradient(90deg, rgba(107, 53, 168, 0.06), rgba(107, 53, 168, 0.25), rgba(107, 53, 168, 0.06));
+  border: 1px solid var(--oro-oscuro);
+  border-left: 0;
+  border-right: 0;
+  box-shadow: none;
+  position: relative;
+}
+.reveal blockquote::before,
+.reveal blockquote::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--oro);
+  font-size: 0.8em;
+}
+.reveal blockquote::before { left: -0.6em; }
+.reveal blockquote::after { right: -0.6em; }
+
+/* ---------- Diagramas mermaid ---------- */
+.reveal .mermaid svg { max-width: 100%; }
+.reveal .mermaid .node rect,
+.reveal .mermaid .node polygon,
+.reveal .mermaid .node path,
+.reveal .mermaid .node circle {
+  fill: var(--purpura-noche) !important;
+  stroke: var(--oro) !important;
+  stroke-width: 1.5px !important;
+}
+.reveal .mermaid .nodeLabel,
+.reveal .mermaid .label,
+.reveal .mermaid text { color: var(--pergamino) !important; fill: var(--pergamino) !important; font-family: var(--r-main-font) !important; }
+.reveal .mermaid .flowchart-link,
+.reveal .mermaid .edgePath path { stroke: var(--oro) !important; }
+.reveal .mermaid marker path, .reveal .mermaid .arrowheadPath { fill: var(--oro) !important; stroke: var(--oro) !important; }
+.reveal .mermaid .edgeLabel { background: var(--tinta) !important; color: var(--purpura-claro) !important; }
+
+/* ---------- Portada y separadores de sección ---------- */
+.reveal section.portada h1 { font-size: 3.1em; margin-bottom: 0.15em; }
+.reveal section.portada h2 {
+  font-family: "Cinzel", serif;
+  color: var(--pergamino);
+  font-weight: 500;
+  font-size: 1.25em;
+}
+.reveal section.portada h2::after { width: 70%; }
+.reveal section.portada p { color: var(--oro); letter-spacing: 0.08em; }
+
+.reveal section.seccion h2 {
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  font-size: 2.3em;
+  background: linear-gradient(100deg, var(--oro-oscuro), var(--oro-claro) 50%, var(--oro-oscuro));
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  text-shadow: none;
+}
+.reveal section.seccion h2::after { color: var(--oro); }
+.reveal section.seccion h3 { font-size: 1em; }
+
+/* ---------- Cartas de tarot ---------- */
+.reveal .cartas {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 3), 1fr);
+  gap: 34px;
+  margin-top: 0.4em;
+}
+.reveal .carta {
+  position: relative;
+  padding: 1.1em 0.9em 1em;
+  min-height: 330px;
+  text-align: center;
+  font-size: 0.72em;
+  border: 1.5px solid var(--oro);
+  border-radius: 6px;
+  outline: 1px solid rgba(201, 154, 91, 0.45);
+  outline-offset: 7px;
+  background:
+    repeating-conic-gradient(from 180deg at 50% 0%, rgba(201, 154, 91, 0.22) 0deg 0.8deg, transparent 0.8deg 9deg) top center / 100% 45% no-repeat,
+    linear-gradient(180deg, rgba(107, 53, 168, 0.12), rgba(5, 3, 8, 0.6));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35em;
+}
+.reveal .carta .icono { font-size: 2.6em; line-height: 1.1; filter: drop-shadow(0 0 12px rgba(179, 148, 224, 0.6)); }
+.reveal .carta .titulo {
+  font-family: "Cinzel", serif;
+  font-weight: 700;
+  font-size: 1.35em;
+  color: var(--oro);
+}
+.reveal .carta::after {
+  content: "• • • • •";
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  font-size: 0.6em;
+  letter-spacing: 0.2em;
+  color: var(--oro-oscuro);
+}
+
+/* ---------- Utilidades ---------- */
+.reveal .ok { color: #7fe3a8; }
+.reveal .bad { color: #ff8a8a; }
+.reveal .small { font-size: 0.6em; opacity: 0.85; }
+.reveal .runa { font-family: "Cinzel", serif; color: var(--oro); letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.7em; }
+.reveal .sello {
+  display: inline-block;
+  font-family: "Cinzel", serif;
+  font-size: 0.6em;
+  letter-spacing: 0.12em;
+  color: var(--oro-claro);
+  padding: 0.25em 0.9em;
+  border: 1px solid var(--oro);
+  border-radius: 999px;
+  background: rgba(107, 53, 168, 0.35);
+}
+
+/* ---------- Controles y barra de progreso ---------- */
+.reveal .progress { color: var(--oro); height: 4px; }
+.reveal .controls { color: var(--oro); }
+.reveal .slide-number {
+  background: transparent;
+  color: var(--oro);
+  font-family: "Cinzel", serif;
+  font-size: 16px;
+  right: 34px;
+  bottom: 26px;
+}
